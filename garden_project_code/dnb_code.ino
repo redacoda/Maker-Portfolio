@@ -9,7 +9,6 @@ float varlum = 0.0;
 RTC_DS3231 rtc;
 DateTime startTime;
 
-// const int  en = 2, rw = 1, rs = 0, d4 = 4, d5 = 5, d6 = 6, d7 = 7, bl = 3;
 LiquidCrystal_I2C lcd(0x27, 16, 02);
 
 void setup()
